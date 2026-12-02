@@ -1,0 +1,16 @@
+{
+ "corpus": "ly/national/acts",
+ "path": "libya/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Ministry of Justice of Libya",
+ "name": "Libya",
+ "code": "LY",
+ "coverage": "1 acts, 2 dated versions from 2016-01-18 to 2016-01-19",
+ "history": "in-force",
+ "history_from": "2016-01-18",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Ministry of Justice of Libya.",
+ "in_force_trailer": "In-force"
+}
