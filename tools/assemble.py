@@ -88,7 +88,7 @@ def main():
             'The PDF text layer was normalised: Arabic presentation forms were converted to standard letters (Unicode NFKC) and the Persian yeh and kaf glyphs to Arabic yeh and kaf. Lines were joined into paragraphs at each paragraph number or letter. Some words keep stray spaces from the PDF text layer.',
             'The repealed articles 229-236, 388-391, 541, 543, 921 and 1109 are removed files from 19 January 2016; the added article 290 bis is a new file.',
         ],
-        'ai_use': ['Claude Code (Claude Sonnet 5.5) wrote the scripts. No model wrote, edited or summarised legal text, and no model runs at data-build or git-build time.'],
+        'ai_use': ['An AI model (an AI model) wrote the scripts. No model wrote, edited or summarised legal text, and no model runs at data-build or git-build time.'],
     }
     out = HERE / 'corpus.json'
     tmp = out.with_suffix('.tmp')
